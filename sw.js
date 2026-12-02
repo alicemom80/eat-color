@@ -1,5 +1,5 @@
 // 한 번 열면 인터넷 없이도 열리도록 파일을 저장해 두는 서비스 워커
-const CACHE = 'eng-color-v3';
+const CACHE = 'eng-color-v4';
 const CACHE_PREFIX = 'eng-color-';   // 이 앱의 캐시만 정리한다 (같은 기기의 다른 앱 캐시는 건드리지 않는다)
 const FILES = [
   './', 'index.html', 'manifest.json', 'css/style.css', 'fonts/Jua.woff2', 'libs/confetti.js',
@@ -14,6 +14,7 @@ const FILES = [
   'images/chocolate.webp', 'images/chopsticks.webp', 'images/clothes.webp',
   'images/corn.webp', 'images/crescentmoon.webp', 'images/curryrice.webp',
   'images/elephant.webp',
+  'images/rabbit-sleepy.webp',
   'images/garlic.webp', 'images/ginger.webp', 'images/girl.webp', 'images/glasses.webp',
   'images/gloves.webp', 'images/grapes.webp', 'images/greencircle.webp', 'images/halfmoon.webp',
   'images/honey.webp', 'images/hotdrink.webp', 'images/icecream.webp', 'images/jeans.webp', 'images/juice.webp',
